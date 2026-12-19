@@ -1,6 +1,7 @@
 # The visor holds a literal night sky, so the operator reads at sleeve size.
 # Ring lettering is baked into the artwork to keep spelling and contrast exact.
 # Flat navy, teal, orange and amber echo mid-century screen-printed patches.
+# Payload is wrapped in long lines so the entrypoint stays readable at a glance.
 import base64
 import os
 
